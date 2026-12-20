@@ -133,7 +133,7 @@ github.com/cloudflare/circl/xof/k12
 # github.com/corpix/uarand v0.2.0
 ## explicit; go 1.17
 github.com/corpix/uarand
-# github.com/creativeprojects/go-selfupdate v1.7.1
+# github.com/creativeprojects/go-selfupdate v1.7.2
 ## explicit; go 1.26.0
 github.com/creativeprojects/go-selfupdate
 github.com/creativeprojects/go-selfupdate/internal
