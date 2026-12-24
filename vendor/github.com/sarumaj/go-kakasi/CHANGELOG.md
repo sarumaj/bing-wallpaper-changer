@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file. The release bot
 writes each version's section from the commits (Conventional Commits) and the hand-written
 Unreleased section.
 
+## 1.1.4 - 2026-12-21
+
+### Dependencies
+
+- update module golang.org/x/text to v0.45.0
+
 ## 1.1.3 - 2026-12-14
 
 ### Dependencies
